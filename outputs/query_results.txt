@@ -1,0 +1,1186 @@
+mysql.exe : mysql: [Warning] Using a password on the command line interface can be insecure.
+At line:1 char:43
++ ... eries.sql | & "C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe" ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (mysql: [Warning...an be insecure.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
++------------------+-------------+
+| amenity_type     | total_count |
++------------------+-------------+
+| hospital         |       54091 |
+| place_of_worship |       32213 |
+| restaurant       |       27403 |
+| clinic           |       21366 |
+| bank             |       17810 |
+| atm              |       11164 |
+| school           |        9609 |
+| college          |        7233 |
+| fuel             |        6817 |
+| dentist          |        5328 |
++------------------+-------------+
++----------------------------------------------+-------------+------------+
+| amenity_type                                 | total_count | percentage |
++----------------------------------------------+-------------+------------+
+| hospital                                     |       54091 |      22.25 |
+| place_of_worship                             |       32213 |      13.25 |
+| restaurant                                   |       27403 |      11.27 |
+| clinic                                       |       21366 |       8.79 |
+| bank                                         |       17810 |       7.33 |
+| atm                                          |       11164 |       4.59 |
+| school                                       |        9609 |       3.95 |
+| college                                      |        7233 |       2.98 |
+| fuel                                         |        6817 |       2.80 |
+| dentist                                      |        5328 |       2.19 |
+| cafe                                         |        4497 |       1.85 |
+| fast_food                                    |        3883 |       1.60 |
+| pharmacy                                     |        3755 |       1.54 |
+| toilets                                      |        2754 |       1.13 |
+| doctors                                      |        2496 |       1.03 |
+| post_office                                  |        2192 |       0.90 |
+| blood_bank                                   |        2153 |       0.89 |
+| police                                       |        2009 |       0.83 |
+| bus_station                                  |        1819 |       0.75 |
+| bench                                        |        1790 |       0.74 |
+| parking                                      |        1536 |       0.63 |
+| waste_basket                                 |        1375 |       0.57 |
+| bar                                          |        1154 |       0.47 |
+| library                                      |        1095 |       0.45 |
+| community_centre                             |        1026 |       0.42 |
+| drinking_water                               |        1017 |       0.42 |
+| marketplace                                  |         987 |       0.41 |
+| cinema                                       |         972 |       0.40 |
+| shelter                                      |         798 |       0.33 |
+| taxi                                         |         797 |       0.33 |
+| kindergarten                                 |         645 |       0.27 |
+| university                                   |         642 |       0.26 |
+| theatre                                      |         594 |       0.24 |
+| bicycle_parking                              |         574 |       0.24 |
+| ferry_terminal                               |         507 |       0.21 |
+| ice_cream                                    |         482 |       0.20 |
+| fountain                                     |         455 |       0.19 |
+| conference_centre                            |         365 |       0.15 |
+| Temple                                       |         349 |       0.14 |
+| food_court                                   |         348 |       0.14 |
+| townhall                                     |         329 |       0.14 |
+| veterinary                                   |         293 |       0.12 |
+| internet_cafe                                |         285 |       0.12 |
+| post_box                                     |         276 |       0.11 |
+| public_building                              |         274 |       0.11 |
+| car_wash                                     |         268 |       0.11 |
+| pub                                          |         240 |       0.10 |
+| driving_school                               |         236 |       0.10 |
+| social_facility                              |         223 |       0.09 |
+| grave_yard                                   |         214 |       0.09 |
+| courthouse                                   |         207 |       0.09 |
+| fire_station                                 |         206 |       0.08 |
+| childcare                                    |         196 |       0.08 |
+| vending_machine                              |         196 |       0.08 |
+| events_venue                                 |         195 |       0.08 |
+| studio                                       |         174 |       0.07 |
+| bicycle_rental                               |         170 |       0.07 |
+| telephone                                    |         162 |       0.07 |
+| motorcycle_parking                           |         144 |       0.06 |
+| parking_space                                |         133 |       0.05 |
+| car_rental                                   |         127 |       0.05 |
+| bureau_de_change                             |         126 |       0.05 |
+| waste_disposal                               |         126 |       0.05 |
+| prep_school                                  |         116 |       0.05 |
+| water_point                                  |         104 |       0.04 |
+| arts_centre                                  |          95 |       0.04 |
+| bicycle_repair_station                       |          94 |       0.04 |
+| language_school                              |          91 |       0.04 |
+| monastery                                    |          90 |       0.04 |
+| nightclub                                    |          85 |       0.03 |
+| swimming_pool                                |          77 |       0.03 |
+| recycling                                    |          76 |       0.03 |
+| social_centre                                |          69 |       0.03 |
+| vehicle_inspection                           |          62 |       0.03 |
+| crematorium                                  |          52 |       0.02 |
+| parking_entrance                             |          51 |       0.02 |
+| prison                                       |          48 |       0.02 |
+| music_school                                 |          47 |       0.02 |
+| charging_station                             |          46 |       0.02 |
+| embassy                                      |          43 |       0.02 |
+| coworking_space                              |          40 |       0.02 |
+| clock                                        |          35 |       0.01 |
+| compressed_air                               |          33 |       0.01 |
+| money_transfer                               |          33 |       0.01 |
+| research_institute                           |          33 |       0.01 |
+| weighbridge                                  |          33 |       0.01 |
+| animal_shelter                               |          26 |       0.01 |
+| payment_terminal                             |          26 |       0.01 |
+| photo_booth                                  |          25 |       0.01 |
+| nursing_home                                 |          20 |       0.01 |
+| lifeguard                                    |          19 |       0.01 |
+| watering_place                               |          16 |       0.01 |
+| boat_rental                                  |          15 |       0.01 |
+| office                                       |          15 |       0.01 |
+| public_bath                                  |          15 |       0.01 |
+| training                                     |          15 |       0.01 |
+| dojo                                         |          14 |       0.01 |
+| polling_station                              |          14 |       0.01 |
+| shop                                         |          13 |       0.01 |
+| waste_transfer_station                       |          13 |       0.01 |
+| yes                                          |          13 |       0.01 |
+| biergarten                                   |          12 |       0.00 |
+| casino                                       |          12 |       0.00 |
+| gym                                          |          12 |       0.00 |
+| post_depot                                   |          12 |       0.00 |
+| public_bookcase                              |          12 |       0.00 |
+| community_hall                               |          11 |       0.00 |
+| laboratory                                   |          10 |       0.00 |
+| shower                                       |          10 |       0.00 |
+| smoking_area                                 |          10 |       0.00 |
+| hunting_stand                                |           9 |       0.00 |
+| letter_box                                   |           9 |       0.00 |
+| spa                                          |           9 |       0.00 |
+| department                                   |           8 |       0.00 |
+| electronics                                  |           8 |       0.00 |
+| reception_desk                               |           8 |       0.00 |
+| car_pooling                                  |           7 |       0.00 |
+| car_sharing                                  |           7 |       0.00 |
+| planetarium                                  |           7 |       0.00 |
+| animal_breeding                              |           6 |       0.00 |
+| juice_bar                                    |           6 |       0.00 |
+| parking;fuel                                 |           6 |       0.00 |
+| auditorium                                   |           5 |       0.00 |
+| club                                         |           5 |       0.00 |
+| optician                                     |           5 |       0.00 |
+| boat_sharing                                 |           4 |       0.00 |
+| dive_centre                                  |           4 |       0.00 |
+| grit_bin                                     |           4 |       0.00 |
+| jeweller                                     |           4 |       0.00 |
+| public                                       |           4 |       0.00 |
+| ranger_station                               |           4 |       0.00 |
+| register_office                              |           4 |       0.00 |
+| bbq                                          |           3 |       0.00 |
+| boat_storage                                 |           3 |       0.00 |
+| bus_stop                                     |           3 |       0.00 |
+| church                                       |           3 |       0.00 |
+| customs                                      |           3 |       0.00 |
+| gymnasium                                    |           3 |       0.00 |
+| home                                         |           3 |       0.00 |
+| marriage hall                                |           3 |       0.00 |
+| payment_centre                               |           3 |       0.00 |
+| printer                                      |           3 |       0.00 |
+| public_office                                |           3 |       0.00 |
+| residence                                    |           3 |       0.00 |
+| restroom                                     |           3 |       0.00 |
+| Auto                                         |           2 |       0.00 |
+| auto_stand                                   |           2 |       0.00 |
+| baby_feeding                                 |           2 |       0.00 |
+| bakery                                       |           2 |       0.00 |
+| cafeteria                                    |           2 |       0.00 |
+| clinic;hospital                              |           2 |       0.00 |
+| commercial                                   |           2 |       0.00 |
+| community_center                             |           2 |       0.00 |
+| courier                                      |           2 |       0.00 |
+| Cremation                                    |           2 |       0.00 |
+| dressing_room                                |           2 |       0.00 |
+| electronics_repair                           |           2 |       0.00 |
+| flour_mill                                   |           2 |       0.00 |
+| food                                         |           2 |       0.00 |
+| Health_post                                  |           2 |       0.00 |
+| hostel                                       |           2 |       0.00 |
+| house                                        |           2 |       0.00 |
+| LPG                                          |           2 |       0.00 |
+| Mandal                                       |           2 |       0.00 |
+| Medical store                                |           2 |       0.00 |
+| meditation_centre                            |           2 |       0.00 |
+| milk-booth                                   |           2 |       0.00 |
+| motorcycle_rental                            |           2 |       0.00 |
+| Party Hall                                   |           2 |       0.00 |
+| place_of_workship                            |           2 |       0.00 |
+| seat                                         |           2 |       0.00 |
+| social_center                                |           2 |       0.00 |
+| stadium                                      |           2 |       0.00 |
+| training_centre                              |           2 |       0.00 |
+| tuition                                      |           2 |       0.00 |
+| youth_centre                                 |           2 |       0.00 |
+| ActiveIdeas                                  |           1 |       0.00 |
+| alpine cottages                              |           1 |       0.00 |
+| amphitheatre                                 |           1 |       0.00 |
+| animal_boarding                              |           1 |       0.00 |
+| Appartment                                   |           1 |       0.00 |
+| architect                                    |           1 |       0.00 |
+| atm;bank                                     |           1 |       0.00 |
+| atm;pharmacy                                 |           1 |       0.00 |
+| AUDITURIUM                                   |           1 |       0.00 |
+| Automation                                   |           1 |       0.00 |
+| autorikshaw                                  |           1 |       0.00 |
+| Ayurvedic Hospital                           |           1 |       0.00 |
+| b                                            |           1 |       0.00 |
+| baby_hatch                                   |           1 |       0.00 |
+| bank;restaurant                              |           1 |       0.00 |
+| bar;pub;restaurant                           |           1 |       0.00 |
+| bar;restaurant                               |           1 |       0.00 |
+| beauty                                       |           1 |       0.00 |
+| book store                                   |           1 |       0.00 |
+| bookhouse                                    |           1 |       0.00 |
+| builder and developer                        |           1 |       0.00 |
+| builderstrinity_telecomms                    |           1 |       0.00 |
+| Bus Station                                  |           1 |       0.00 |
+| Bus stop                                     |           1 |       0.00 |
+| bus_depot                                    |           1 |       0.00 |
+| bus_stand                                    |           1 |       0.00 |
+| bus_station;cafe                             |           1 |       0.00 |
+| business_service                             |           1 |       0.00 |
+| cafe;coworking_space                         |           1 |       0.00 |
+| Cenera Bank,Sector 34-A                      |           1 |       0.00 |
+| center                                       |           1 |       0.00 |
+| center for sustainable social development    |           1 |       0.00 |
+| Chemistry Dept                               |           1 |       0.00 |
+| clinic;pharmacy                              |           1 |       0.00 |
+| cloakroom                                    |           1 |       0.00 |
+| clothes                                      |           1 |       0.00 |
+| coaching class                               |           1 |       0.00 |
+| cold_storage                                 |           1 |       0.00 |
+| communications_tower                         |           1 |       0.00 |
+| Community Development                        |           1 |       0.00 |
+| COMPANY                                      |           1 |       0.00 |
+| confectionary                                |           1 |       0.00 |
+| convention store                             |           1 |       0.00 |
+| Corporate Media Men Advertising Ltd          |           1 |       0.00 |
+| crossroad                                    |           1 |       0.00 |
+| Dental Clinic, Dentist                       |           1 |       0.00 |
+| department store                             |           1 |       0.00 |
+| Departmental Store                           |           1 |       0.00 |
+| Dept                                         |           1 |       0.00 |
+| dhobi_ghat                                   |           1 |       0.00 |
+| diagnostic_center                            |           1 |       0.00 |
+| diagnostic_centre                            |           1 |       0.00 |
+| diagnostics                                  |           1 |       0.00 |
+| Dispensary                                   |           1 |       0.00 |
+| Distance Education                           |           1 |       0.00 |
+| disused                                      |           1 |       0.00 |
+| dormitory                                    |           1 |       0.00 |
+| dress showrrom                               |           1 |       0.00 |
+| Drinking Water Facility                      |           1 |       0.00 |
+| Edutainment                                  |           1 |       0.00 |
+| Election Commission Office                   |           1 |       0.00 |
+| electric socket                              |           1 |       0.00 |
+| exhibition_centre                            |           1 |       0.00 |
+| factory                                      |           1 |       0.00 |
+| Family Health Clinic                         |           1 |       0.00 |
+| fast_food;bar                                |           1 |       0.00 |
+| fast_food;place_of_worship                   |           1 |       0.00 |
+| finance                                      |           1 |       0.00 |
+| financial                                    |           1 |       0.00 |
+| financial_advice                             |           1 |       0.00 |
+| flower_shop                                  |           1 |       0.00 |
+| Food quality check                           |           1 |       0.00 |
+| Forex                                        |           1 |       0.00 |
+| fuel;charging_station                        |           1 |       0.00 |
+| fuel;post_office                             |           1 |       0.00 |
+| function_hall                                |           1 |       0.00 |
+| gallery                                      |           1 |       0.00 |
+| gambling                                     |           1 |       0.00 |
+| Garbage Collection Units                     |           1 |       0.00 |
+| Garden                                       |           1 |       0.00 |
+| gas cylinder BP                              |           1 |       0.00 |
+| geology Dept                                 |           1 |       0.00 |
+| government                                   |           1 |       0.00 |
+| govt office                                  |           1 |       0.00 |
+| Gurudwara                                    |           1 |       0.00 |
+| Health centre                                |           1 |       0.00 |
+| healthpost                                   |           1 |       0.00 |
+| hospital;bank                                |           1 |       0.00 |
+| J.P.Nagar branch                             |           1 |       0.00 |
+| Juice_center                                 |           1 |       0.00 |
+| K.G_school                                   |           1 |       0.00 |
+| Karumariamman Temple                         |           1 |       0.00 |
+| kennels                                      |           1 |       0.00 |
+| kids_area                                    |           1 |       0.00 |
+| Kirloskar Institite Of Advanced Mgmt Studies |           1 |       0.00 |
+| Ladies Hostel                                |           1 |       0.00 |
+| lavoir                                       |           1 |       0.00 |
+| lecture_hall                                 |           1 |       0.00 |
+| logistics                                    |           1 |       0.00 |
+| LORD GANESHA TEMPLE                          |           1 |       0.00 |
+| love_hotel                                   |           1 |       0.00 |
+| machineshop                                  |           1 |       0.00 |
+| madrasa                                      |           1 |       0.00 |
+| mall                                         |           1 |       0.00 |
+| marketplace;taxi                             |           1 |       0.00 |
+| martial_arts                                 |           1 |       0.00 |
+| meesava                                      |           1 |       0.00 |
+| memorial                                     |           1 |       0.00 |
+| Metro                                        |           1 |       0.00 |
+| milk_collection                              |           1 |       0.00 |
+| mobile shop                                  |           1 |       0.00 |
+| Mokhada                                      |           1 |       0.00 |
+| money-transfer                               |           1 |       0.00 |
+| motorcycle                                   |           1 |       0.00 |
+| Muthoot Finance                              |           1 |       0.00 |
+| narath                                       |           1 |       0.00 |
+| Neelankavil                                  |           1 |       0.00 |
+| Netcom Solution, Sector 22-C                 |           1 |       0.00 |
+| Nisargopchar Ashram                          |           1 |       0.00 |
+| Office Space                                 |           1 |       0.00 |
+| Open Auditorium                              |           1 |       0.00 |
+| orphanage                                    |           1 |       0.00 |
+| party location                               |           1 |       0.00 |
+| Petrol Bunk                                  |           1 |       0.00 |
+| phone service provider                       |           1 |       0.00 |
+| picnic spot                                  |           1 |       0.00 |
+| place_of_worship;parking                     |           1 |       0.00 |
+| Playground                                   |           1 |       0.00 |
+| police station                               |           1 |       0.00 |
+| polling_booth                                |           1 |       0.00 |
+| polyclinic                                   |           1 |       0.00 |
+| power_office                                 |           1 |       0.00 |
+| Prayer Space                                 |           1 |       0.00 |
+| preschool                                    |           1 |       0.00 |
+| printers                                     |           1 |       0.00 |
+| public_hall                                  |           1 |       0.00 |
+| public_transport                             |           1 |       0.00 |
+| Raichur Medical College                      |           1 |       0.00 |
+| railway booking office                       |           1 |       0.00 |
+| Reasearch Center                             |           1 |       0.00 |
+| refugee_site                                 |           1 |       0.00 |
+| rental                                       |           1 |       0.00 |
+| RESIDENTIAL                                  |           1 |       0.00 |
+| rest_house                                   |           1 |       0.00 |
+| restaurant & bar                             |           1 |       0.00 |
+| restaurant;bank                              |           1 |       0.00 |
+| restaurant;cafe                              |           1 |       0.00 |
+| road                                         |           1 |       0.00 |
+| salon                                        |           1 |       0.00 |
+| school;hospital                              |           1 |       0.00 |
+| showroom                                     |           1 |       0.00 |
+| shrine                                       |           1 |       0.00 |
+| social facility                              |           1 |       0.00 |
+| social_club                                  |           1 |       0.00 |
+| South Rampart Street                         |           1 |       0.00 |
+| spa, saloon, cafe                            |           1 |       0.00 |
+| Sports Stadium                               |           1 |       0.00 |
+| stationery                                   |           1 |       0.00 |
+| streetfood                                   |           1 |       0.00 |
+| Suvidha Market, Netaji Nagar                 |           1 |       0.00 |
+| swimming                                     |           1 |       0.00 |
+| Syndicate bank                               |           1 |       0.00 |
+| taxi;bank                                    |           1 |       0.00 |
+| terminal                                     |           1 |       0.00 |
+| tiffincenter                                 |           1 |       0.00 |
+| tower_of_silence                             |           1 |       0.00 |
+| traffic education                            |           1 |       0.00 |
+| traffic signal                               |           1 |       0.00 |
+| traffic_signal                               |           1 |       0.00 |
+| training_center                              |           1 |       0.00 |
+| transport                                    |           1 |       0.00 |
+| ultrasound_scanning                          |           1 |       0.00 |
+| vendor                                       |           1 |       0.00 |
+| village_hall                                 |           1 |       0.00 |
+| well                                         |           1 |       0.00 |
+| yoga_classes                                 |           1 |       0.00 |
++----------------------------------------------+-------------+------------+
++------------+------------+
+| sector     | total_pois |
++------------+------------+
+| Healthcare |      77953 |
+| Food       |      35783 |
++------------+------------+
++----------------+-------------+
+| leisure_type   | total_count |
++----------------+-------------+
+| park           |        1798 |
+| playground     |         773 |
+| fitness_centre |         580 |
+| resort         |         544 |
+| pitch          |         497 |
++----------------+-------------+
++---------------+
+| common_type   |
++---------------+
+| club          |
+| swimming_pool |
+| gym           |
+| stadium       |
+| spa           |
+| yes           |
+| Garden        |
+| Playground    |
+| social_club   |
++---------------+
++----------------------------------------------+-------------+---------------+
+| amenity_type                                 | total_count | rank_position |
++----------------------------------------------+-------------+---------------+
+| hospital                                     |       54091 |             1 |
+| place_of_worship                             |       32213 |             2 |
+| restaurant                                   |       27403 |             3 |
+| clinic                                       |       21366 |             4 |
+| bank                                         |       17810 |             5 |
+| atm                                          |       11164 |             6 |
+| school                                       |        9609 |             7 |
+| college                                      |        7233 |             8 |
+| fuel                                         |        6817 |             9 |
+| dentist                                      |        5328 |            10 |
+| cafe                                         |        4497 |            11 |
+| fast_food                                    |        3883 |            12 |
+| pharmacy                                     |        3755 |            13 |
+| toilets                                      |        2754 |            14 |
+| doctors                                      |        2496 |            15 |
+| post_office                                  |        2192 |            16 |
+| blood_bank                                   |        2153 |            17 |
+| police                                       |        2009 |            18 |
+| bus_station                                  |        1819 |            19 |
+| bench                                        |        1790 |            20 |
+| parking                                      |        1536 |            21 |
+| waste_basket                                 |        1375 |            22 |
+| bar                                          |        1154 |            23 |
+| library                                      |        1095 |            24 |
+| community_centre                             |        1026 |            25 |
+| drinking_water                               |        1017 |            26 |
+| marketplace                                  |         987 |            27 |
+| cinema                                       |         972 |            28 |
+| shelter                                      |         798 |            29 |
+| taxi                                         |         797 |            30 |
+| kindergarten                                 |         645 |            31 |
+| university                                   |         642 |            32 |
+| theatre                                      |         594 |            33 |
+| bicycle_parking                              |         574 |            34 |
+| ferry_terminal                               |         507 |            35 |
+| ice_cream                                    |         482 |            36 |
+| fountain                                     |         455 |            37 |
+| conference_centre                            |         365 |            38 |
+| Temple                                       |         349 |            39 |
+| food_court                                   |         348 |            40 |
+| townhall                                     |         329 |            41 |
+| veterinary                                   |         293 |            42 |
+| internet_cafe                                |         285 |            43 |
+| post_box                                     |         276 |            44 |
+| public_building                              |         274 |            45 |
+| car_wash                                     |         268 |            46 |
+| pub                                          |         240 |            47 |
+| driving_school                               |         236 |            48 |
+| social_facility                              |         223 |            49 |
+| grave_yard                                   |         214 |            50 |
+| courthouse                                   |         207 |            51 |
+| fire_station                                 |         206 |            52 |
+| childcare                                    |         196 |            53 |
+| vending_machine                              |         196 |            53 |
+| events_venue                                 |         195 |            55 |
+| studio                                       |         174 |            56 |
+| bicycle_rental                               |         170 |            57 |
+| telephone                                    |         162 |            58 |
+| motorcycle_parking                           |         144 |            59 |
+| parking_space                                |         133 |            60 |
+| car_rental                                   |         127 |            61 |
+| bureau_de_change                             |         126 |            62 |
+| waste_disposal                               |         126 |            62 |
+| prep_school                                  |         116 |            64 |
+| water_point                                  |         104 |            65 |
+| arts_centre                                  |          95 |            66 |
+| bicycle_repair_station                       |          94 |            67 |
+| language_school                              |          91 |            68 |
+| monastery                                    |          90 |            69 |
+| nightclub                                    |          85 |            70 |
+| swimming_pool                                |          77 |            71 |
+| recycling                                    |          76 |            72 |
+| social_centre                                |          69 |            73 |
+| vehicle_inspection                           |          62 |            74 |
+| crematorium                                  |          52 |            75 |
+| parking_entrance                             |          51 |            76 |
+| prison                                       |          48 |            77 |
+| music_school                                 |          47 |            78 |
+| charging_station                             |          46 |            79 |
+| embassy                                      |          43 |            80 |
+| coworking_space                              |          40 |            81 |
+| clock                                        |          35 |            82 |
+| compressed_air                               |          33 |            83 |
+| money_transfer                               |          33 |            83 |
+| research_institute                           |          33 |            83 |
+| weighbridge                                  |          33 |            83 |
+| animal_shelter                               |          26 |            87 |
+| payment_terminal                             |          26 |            87 |
+| photo_booth                                  |          25 |            89 |
+| nursing_home                                 |          20 |            90 |
+| lifeguard                                    |          19 |            91 |
+| watering_place                               |          16 |            92 |
+| boat_rental                                  |          15 |            93 |
+| office                                       |          15 |            93 |
+| public_bath                                  |          15 |            93 |
+| training                                     |          15 |            93 |
+| dojo                                         |          14 |            97 |
+| polling_station                              |          14 |            97 |
+| shop                                         |          13 |            99 |
+| waste_transfer_station                       |          13 |            99 |
+| yes                                          |          13 |            99 |
+| biergarten                                   |          12 |           102 |
+| casino                                       |          12 |           102 |
+| gym                                          |          12 |           102 |
+| post_depot                                   |          12 |           102 |
+| public_bookcase                              |          12 |           102 |
+| community_hall                               |          11 |           107 |
+| laboratory                                   |          10 |           108 |
+| shower                                       |          10 |           108 |
+| smoking_area                                 |          10 |           108 |
+| hunting_stand                                |           9 |           111 |
+| letter_box                                   |           9 |           111 |
+| spa                                          |           9 |           111 |
+| department                                   |           8 |           114 |
+| electronics                                  |           8 |           114 |
+| reception_desk                               |           8 |           114 |
+| car_pooling                                  |           7 |           117 |
+| car_sharing                                  |           7 |           117 |
+| planetarium                                  |           7 |           117 |
+| animal_breeding                              |           6 |           120 |
+| juice_bar                                    |           6 |           120 |
+| parking;fuel                                 |           6 |           120 |
+| auditorium                                   |           5 |           123 |
+| club                                         |           5 |           123 |
+| optician                                     |           5 |           123 |
+| boat_sharing                                 |           4 |           126 |
+| dive_centre                                  |           4 |           126 |
+| grit_bin                                     |           4 |           126 |
+| jeweller                                     |           4 |           126 |
+| public                                       |           4 |           126 |
+| ranger_station                               |           4 |           126 |
+| register_office                              |           4 |           126 |
+| bbq                                          |           3 |           133 |
+| boat_storage                                 |           3 |           133 |
+| bus_stop                                     |           3 |           133 |
+| church                                       |           3 |           133 |
+| customs                                      |           3 |           133 |
+| gymnasium                                    |           3 |           133 |
+| home                                         |           3 |           133 |
+| marriage hall                                |           3 |           133 |
+| payment_centre                               |           3 |           133 |
+| printer                                      |           3 |           133 |
+| public_office                                |           3 |           133 |
+| residence                                    |           3 |           133 |
+| restroom                                     |           3 |           133 |
+| Auto                                         |           2 |           146 |
+| auto_stand                                   |           2 |           146 |
+| baby_feeding                                 |           2 |           146 |
+| bakery                                       |           2 |           146 |
+| cafeteria                                    |           2 |           146 |
+| clinic;hospital                              |           2 |           146 |
+| commercial                                   |           2 |           146 |
+| community_center                             |           2 |           146 |
+| courier                                      |           2 |           146 |
+| Cremation                                    |           2 |           146 |
+| dressing_room                                |           2 |           146 |
+| electronics_repair                           |           2 |           146 |
+| flour_mill                                   |           2 |           146 |
+| food                                         |           2 |           146 |
+| Health_post                                  |           2 |           146 |
+| hostel                                       |           2 |           146 |
+| house                                        |           2 |           146 |
+| LPG                                          |           2 |           146 |
+| Mandal                                       |           2 |           146 |
+| Medical store                                |           2 |           146 |
+| meditation_centre                            |           2 |           146 |
+| milk-booth                                   |           2 |           146 |
+| motorcycle_rental                            |           2 |           146 |
+| Party Hall                                   |           2 |           146 |
+| place_of_workship                            |           2 |           146 |
+| seat                                         |           2 |           146 |
+| social_center                                |           2 |           146 |
+| stadium                                      |           2 |           146 |
+| training_centre                              |           2 |           146 |
+| tuition                                      |           2 |           146 |
+| youth_centre                                 |           2 |           146 |
+| ActiveIdeas                                  |           1 |           177 |
+| alpine cottages                              |           1 |           177 |
+| amphitheatre                                 |           1 |           177 |
+| animal_boarding                              |           1 |           177 |
+| Appartment                                   |           1 |           177 |
+| architect                                    |           1 |           177 |
+| atm;bank                                     |           1 |           177 |
+| atm;pharmacy                                 |           1 |           177 |
+| AUDITURIUM                                   |           1 |           177 |
+| Automation                                   |           1 |           177 |
+| autorikshaw                                  |           1 |           177 |
+| Ayurvedic Hospital                           |           1 |           177 |
+| b                                            |           1 |           177 |
+| baby_hatch                                   |           1 |           177 |
+| bank;restaurant                              |           1 |           177 |
+| bar;pub;restaurant                           |           1 |           177 |
+| bar;restaurant                               |           1 |           177 |
+| beauty                                       |           1 |           177 |
+| book store                                   |           1 |           177 |
+| bookhouse                                    |           1 |           177 |
+| builder and developer                        |           1 |           177 |
+| builderstrinity_telecomms                    |           1 |           177 |
+| Bus Station                                  |           1 |           177 |
+| Bus stop                                     |           1 |           177 |
+| bus_depot                                    |           1 |           177 |
+| bus_stand                                    |           1 |           177 |
+| bus_station;cafe                             |           1 |           177 |
+| business_service                             |           1 |           177 |
+| cafe;coworking_space                         |           1 |           177 |
+| Cenera Bank,Sector 34-A                      |           1 |           177 |
+| center                                       |           1 |           177 |
+| center for sustainable social development    |           1 |           177 |
+| Chemistry Dept                               |           1 |           177 |
+| clinic;pharmacy                              |           1 |           177 |
+| cloakroom                                    |           1 |           177 |
+| clothes                                      |           1 |           177 |
+| coaching class                               |           1 |           177 |
+| cold_storage                                 |           1 |           177 |
+| communications_tower                         |           1 |           177 |
+| Community Development                        |           1 |           177 |
+| COMPANY                                      |           1 |           177 |
+| confectionary                                |           1 |           177 |
+| convention store                             |           1 |           177 |
+| Corporate Media Men Advertising Ltd          |           1 |           177 |
+| crossroad                                    |           1 |           177 |
+| Dental Clinic, Dentist                       |           1 |           177 |
+| department store                             |           1 |           177 |
+| Departmental Store                           |           1 |           177 |
+| Dept                                         |           1 |           177 |
+| dhobi_ghat                                   |           1 |           177 |
+| diagnostic_center                            |           1 |           177 |
+| diagnostic_centre                            |           1 |           177 |
+| diagnostics                                  |           1 |           177 |
+| Dispensary                                   |           1 |           177 |
+| Distance Education                           |           1 |           177 |
+| disused                                      |           1 |           177 |
+| dormitory                                    |           1 |           177 |
+| dress showrrom                               |           1 |           177 |
+| Drinking Water Facility                      |           1 |           177 |
+| Edutainment                                  |           1 |           177 |
+| Election Commission Office                   |           1 |           177 |
+| electric socket                              |           1 |           177 |
+| exhibition_centre                            |           1 |           177 |
+| factory                                      |           1 |           177 |
+| Family Health Clinic                         |           1 |           177 |
+| fast_food;bar                                |           1 |           177 |
+| fast_food;place_of_worship                   |           1 |           177 |
+| finance                                      |           1 |           177 |
+| financial                                    |           1 |           177 |
+| financial_advice                             |           1 |           177 |
+| flower_shop                                  |           1 |           177 |
+| Food quality check                           |           1 |           177 |
+| Forex                                        |           1 |           177 |
+| fuel;charging_station                        |           1 |           177 |
+| fuel;post_office                             |           1 |           177 |
+| function_hall                                |           1 |           177 |
+| gallery                                      |           1 |           177 |
+| gambling                                     |           1 |           177 |
+| Garbage Collection Units                     |           1 |           177 |
+| Garden                                       |           1 |           177 |
+| gas cylinder BP                              |           1 |           177 |
+| geology Dept                                 |           1 |           177 |
+| government                                   |           1 |           177 |
+| govt office                                  |           1 |           177 |
+| Gurudwara                                    |           1 |           177 |
+| Health centre                                |           1 |           177 |
+| healthpost                                   |           1 |           177 |
+| hospital;bank                                |           1 |           177 |
+| J.P.Nagar branch                             |           1 |           177 |
+| Juice_center                                 |           1 |           177 |
+| K.G_school                                   |           1 |           177 |
+| Karumariamman Temple                         |           1 |           177 |
+| kennels                                      |           1 |           177 |
+| kids_area                                    |           1 |           177 |
+| Kirloskar Institite Of Advanced Mgmt Studies |           1 |           177 |
+| Ladies Hostel                                |           1 |           177 |
+| lavoir                                       |           1 |           177 |
+| lecture_hall                                 |           1 |           177 |
+| logistics                                    |           1 |           177 |
+| LORD GANESHA TEMPLE                          |           1 |           177 |
+| love_hotel                                   |           1 |           177 |
+| machineshop                                  |           1 |           177 |
+| madrasa                                      |           1 |           177 |
+| mall                                         |           1 |           177 |
+| marketplace;taxi                             |           1 |           177 |
+| martial_arts                                 |           1 |           177 |
+| meesava                                      |           1 |           177 |
+| memorial                                     |           1 |           177 |
+| Metro                                        |           1 |           177 |
+| milk_collection                              |           1 |           177 |
+| mobile shop                                  |           1 |           177 |
+| Mokhada                                      |           1 |           177 |
+| money-transfer                               |           1 |           177 |
+| motorcycle                                   |           1 |           177 |
+| Muthoot Finance                              |           1 |           177 |
+| narath                                       |           1 |           177 |
+| Neelankavil                                  |           1 |           177 |
+| Netcom Solution, Sector 22-C                 |           1 |           177 |
+| Nisargopchar Ashram                          |           1 |           177 |
+| Office Space                                 |           1 |           177 |
+| Open Auditorium                              |           1 |           177 |
+| orphanage                                    |           1 |           177 |
+| party location                               |           1 |           177 |
+| Petrol Bunk                                  |           1 |           177 |
+| phone service provider                       |           1 |           177 |
+| picnic spot                                  |           1 |           177 |
+| place_of_worship;parking                     |           1 |           177 |
+| Playground                                   |           1 |           177 |
+| police station                               |           1 |           177 |
+| polling_booth                                |           1 |           177 |
+| polyclinic                                   |           1 |           177 |
+| power_office                                 |           1 |           177 |
+| Prayer Space                                 |           1 |           177 |
+| preschool                                    |           1 |           177 |
+| printers                                     |           1 |           177 |
+| public_hall                                  |           1 |           177 |
+| public_transport                             |           1 |           177 |
+| Raichur Medical College                      |           1 |           177 |
+| railway booking office                       |           1 |           177 |
+| Reasearch Center                             |           1 |           177 |
+| refugee_site                                 |           1 |           177 |
+| rental                                       |           1 |           177 |
+| RESIDENTIAL                                  |           1 |           177 |
+| rest_house                                   |           1 |           177 |
+| restaurant & bar                             |           1 |           177 |
+| restaurant;bank                              |           1 |           177 |
+| restaurant;cafe                              |           1 |           177 |
+| road                                         |           1 |           177 |
+| salon                                        |           1 |           177 |
+| school;hospital                              |           1 |           177 |
+| showroom                                     |           1 |           177 |
+| shrine                                       |           1 |           177 |
+| social facility                              |           1 |           177 |
+| social_club                                  |           1 |           177 |
+| South Rampart Street                         |           1 |           177 |
+| spa, saloon, cafe                            |           1 |           177 |
+| Sports Stadium                               |           1 |           177 |
+| stationery                                   |           1 |           177 |
+| streetfood                                   |           1 |           177 |
+| Suvidha Market, Netaji Nagar                 |           1 |           177 |
+| swimming                                     |           1 |           177 |
+| Syndicate bank                               |           1 |           177 |
+| taxi;bank                                    |           1 |           177 |
+| terminal                                     |           1 |           177 |
+| tiffincenter                                 |           1 |           177 |
+| tower_of_silence                             |           1 |           177 |
+| traffic education                            |           1 |           177 |
+| traffic signal                               |           1 |           177 |
+| traffic_signal                               |           1 |           177 |
+| training_center                              |           1 |           177 |
+| transport                                    |           1 |           177 |
+| ultrasound_scanning                          |           1 |           177 |
+| vendor                                       |           1 |           177 |
+| village_hall                                 |           1 |           177 |
+| well                                         |           1 |           177 |
+| yoga_classes                                 |           1 |           177 |
++----------------------------------------------+-------------+---------------+
++----------------------------------------------+----------------+---------------+
+| amenity_type                                 | category_count | running_total |
++----------------------------------------------+----------------+---------------+
+| hospital                                     |          54091 |         54091 |
+| place_of_worship                             |          32213 |         86304 |
+| restaurant                                   |          27403 |        113707 |
+| clinic                                       |          21366 |        135073 |
+| bank                                         |          17810 |        152883 |
+| atm                                          |          11164 |        164047 |
+| school                                       |           9609 |        173656 |
+| college                                      |           7233 |        180889 |
+| fuel                                         |           6817 |        187706 |
+| dentist                                      |           5328 |        193034 |
+| cafe                                         |           4497 |        197531 |
+| fast_food                                    |           3883 |        201414 |
+| pharmacy                                     |           3755 |        205169 |
+| toilets                                      |           2754 |        207923 |
+| doctors                                      |           2496 |        210419 |
+| post_office                                  |           2192 |        212611 |
+| blood_bank                                   |           2153 |        214764 |
+| police                                       |           2009 |        216773 |
+| bus_station                                  |           1819 |        218592 |
+| bench                                        |           1790 |        220382 |
+| parking                                      |           1536 |        221918 |
+| waste_basket                                 |           1375 |        223293 |
+| bar                                          |           1154 |        224447 |
+| library                                      |           1095 |        225542 |
+| community_centre                             |           1026 |        226568 |
+| drinking_water                               |           1017 |        227585 |
+| marketplace                                  |            987 |        228572 |
+| cinema                                       |            972 |        229544 |
+| shelter                                      |            798 |        230342 |
+| taxi                                         |            797 |        231139 |
+| kindergarten                                 |            645 |        231784 |
+| university                                   |            642 |        232426 |
+| theatre                                      |            594 |        233020 |
+| bicycle_parking                              |            574 |        233594 |
+| ferry_terminal                               |            507 |        234101 |
+| ice_cream                                    |            482 |        234583 |
+| fountain                                     |            455 |        235038 |
+| conference_centre                            |            365 |        235403 |
+| Temple                                       |            349 |        235752 |
+| food_court                                   |            348 |        236100 |
+| townhall                                     |            329 |        236429 |
+| veterinary                                   |            293 |        236722 |
+| internet_cafe                                |            285 |        237007 |
+| post_box                                     |            276 |        237283 |
+| public_building                              |            274 |        237557 |
+| car_wash                                     |            268 |        237825 |
+| pub                                          |            240 |        238065 |
+| driving_school                               |            236 |        238301 |
+| social_facility                              |            223 |        238524 |
+| grave_yard                                   |            214 |        238738 |
+| courthouse                                   |            207 |        238945 |
+| fire_station                                 |            206 |        239151 |
+| childcare                                    |            196 |        239543 |
+| vending_machine                              |            196 |        239543 |
+| events_venue                                 |            195 |        239738 |
+| studio                                       |            174 |        239912 |
+| bicycle_rental                               |            170 |        240082 |
+| telephone                                    |            162 |        240244 |
+| motorcycle_parking                           |            144 |        240388 |
+| parking_space                                |            133 |        240521 |
+| car_rental                                   |            127 |        240648 |
+| bureau_de_change                             |            126 |        240900 |
+| waste_disposal                               |            126 |        240900 |
+| prep_school                                  |            116 |        241016 |
+| water_point                                  |            104 |        241120 |
+| arts_centre                                  |             95 |        241215 |
+| bicycle_repair_station                       |             94 |        241309 |
+| language_school                              |             91 |        241400 |
+| monastery                                    |             90 |        241490 |
+| nightclub                                    |             85 |        241575 |
+| swimming_pool                                |             77 |        241652 |
+| recycling                                    |             76 |        241728 |
+| social_centre                                |             69 |        241797 |
+| vehicle_inspection                           |             62 |        241859 |
+| crematorium                                  |             52 |        241911 |
+| parking_entrance                             |             51 |        241962 |
+| prison                                       |             48 |        242010 |
+| music_school                                 |             47 |        242057 |
+| charging_station                             |             46 |        242103 |
+| embassy                                      |             43 |        242146 |
+| coworking_space                              |             40 |        242186 |
+| clock                                        |             35 |        242221 |
+| compressed_air                               |             33 |        242353 |
+| money_transfer                               |             33 |        242353 |
+| research_institute                           |             33 |        242353 |
+| weighbridge                                  |             33 |        242353 |
+| animal_shelter                               |             26 |        242405 |
+| payment_terminal                             |             26 |        242405 |
+| photo_booth                                  |             25 |        242430 |
+| nursing_home                                 |             20 |        242450 |
+| lifeguard                                    |             19 |        242469 |
+| watering_place                               |             16 |        242485 |
+| boat_rental                                  |             15 |        242545 |
+| office                                       |             15 |        242545 |
+| public_bath                                  |             15 |        242545 |
+| training                                     |             15 |        242545 |
+| dojo                                         |             14 |        242573 |
+| polling_station                              |             14 |        242573 |
+| shop                                         |             13 |        242612 |
+| waste_transfer_station                       |             13 |        242612 |
+| yes                                          |             13 |        242612 |
+| biergarten                                   |             12 |        242672 |
+| casino                                       |             12 |        242672 |
+| gym                                          |             12 |        242672 |
+| post_depot                                   |             12 |        242672 |
+| public_bookcase                              |             12 |        242672 |
+| community_hall                               |             11 |        242683 |
+| laboratory                                   |             10 |        242713 |
+| shower                                       |             10 |        242713 |
+| smoking_area                                 |             10 |        242713 |
+| hunting_stand                                |              9 |        242740 |
+| letter_box                                   |              9 |        242740 |
+| spa                                          |              9 |        242740 |
+| department                                   |              8 |        242764 |
+| electronics                                  |              8 |        242764 |
+| reception_desk                               |              8 |        242764 |
+| car_pooling                                  |              7 |        242785 |
+| car_sharing                                  |              7 |        242785 |
+| planetarium                                  |              7 |        242785 |
+| animal_breeding                              |              6 |        242803 |
+| juice_bar                                    |              6 |        242803 |
+| parking;fuel                                 |              6 |        242803 |
+| auditorium                                   |              5 |        242818 |
+| club                                         |              5 |        242818 |
+| optician                                     |              5 |        242818 |
+| boat_sharing                                 |              4 |        242846 |
+| dive_centre                                  |              4 |        242846 |
+| grit_bin                                     |              4 |        242846 |
+| jeweller                                     |              4 |        242846 |
+| public                                       |              4 |        242846 |
+| ranger_station                               |              4 |        242846 |
+| register_office                              |              4 |        242846 |
+| bbq                                          |              3 |        242885 |
+| boat_storage                                 |              3 |        242885 |
+| bus_stop                                     |              3 |        242885 |
+| church                                       |              3 |        242885 |
+| customs                                      |              3 |        242885 |
+| gymnasium                                    |              3 |        242885 |
+| home                                         |              3 |        242885 |
+| marriage hall                                |              3 |        242885 |
+| payment_centre                               |              3 |        242885 |
+| printer                                      |              3 |        242885 |
+| public_office                                |              3 |        242885 |
+| residence                                    |              3 |        242885 |
+| restroom                                     |              3 |        242885 |
+| Auto                                         |              2 |        242947 |
+| auto_stand                                   |              2 |        242947 |
+| baby_feeding                                 |              2 |        242947 |
+| bakery                                       |              2 |        242947 |
+| cafeteria                                    |              2 |        242947 |
+| clinic;hospital                              |              2 |        242947 |
+| commercial                                   |              2 |        242947 |
+| community_center                             |              2 |        242947 |
+| courier                                      |              2 |        242947 |
+| Cremation                                    |              2 |        242947 |
+| dressing_room                                |              2 |        242947 |
+| electronics_repair                           |              2 |        242947 |
+| flour_mill                                   |              2 |        242947 |
+| food                                         |              2 |        242947 |
+| Health_post                                  |              2 |        242947 |
+| hostel                                       |              2 |        242947 |
+| house                                        |              2 |        242947 |
+| LPG                                          |              2 |        242947 |
+| Mandal                                       |              2 |        242947 |
+| Medical store                                |              2 |        242947 |
+| meditation_centre                            |              2 |        242947 |
+| milk-booth                                   |              2 |        242947 |
+| motorcycle_rental                            |              2 |        242947 |
+| Party Hall                                   |              2 |        242947 |
+| place_of_workship                            |              2 |        242947 |
+| seat                                         |              2 |        242947 |
+| social_center                                |              2 |        242947 |
+| stadium                                      |              2 |        242947 |
+| training_centre                              |              2 |        242947 |
+| tuition                                      |              2 |        242947 |
+| youth_centre                                 |              2 |        242947 |
+| ActiveIdeas                                  |              1 |        243123 |
+| alpine cottages                              |              1 |        243123 |
+| amphitheatre                                 |              1 |        243123 |
+| animal_boarding                              |              1 |        243123 |
+| Appartment                                   |              1 |        243123 |
+| architect                                    |              1 |        243123 |
+| atm;bank                                     |              1 |        243123 |
+| atm;pharmacy                                 |              1 |        243123 |
+| AUDITURIUM                                   |              1 |        243123 |
+| Automation                                   |              1 |        243123 |
+| autorikshaw                                  |              1 |        243123 |
+| Ayurvedic Hospital                           |              1 |        243123 |
+| b                                            |              1 |        243123 |
+| baby_hatch                                   |              1 |        243123 |
+| bank;restaurant                              |              1 |        243123 |
+| bar;pub;restaurant                           |              1 |        243123 |
+| bar;restaurant                               |              1 |        243123 |
+| beauty                                       |              1 |        243123 |
+| book store                                   |              1 |        243123 |
+| bookhouse                                    |              1 |        243123 |
+| builder and developer                        |              1 |        243123 |
+| builderstrinity_telecomms                    |              1 |        243123 |
+| Bus Station                                  |              1 |        243123 |
+| Bus stop                                     |              1 |        243123 |
+| bus_depot                                    |              1 |        243123 |
+| bus_stand                                    |              1 |        243123 |
+| bus_station;cafe                             |              1 |        243123 |
+| business_service                             |              1 |        243123 |
+| cafe;coworking_space                         |              1 |        243123 |
+| Cenera Bank,Sector 34-A                      |              1 |        243123 |
+| center                                       |              1 |        243123 |
+| center for sustainable social development    |              1 |        243123 |
+| Chemistry Dept                               |              1 |        243123 |
+| clinic;pharmacy                              |              1 |        243123 |
+| cloakroom                                    |              1 |        243123 |
+| clothes                                      |              1 |        243123 |
+| coaching class                               |              1 |        243123 |
+| cold_storage                                 |              1 |        243123 |
+| communications_tower                         |              1 |        243123 |
+| Community Development                        |              1 |        243123 |
+| COMPANY                                      |              1 |        243123 |
+| confectionary                                |              1 |        243123 |
+| convention store                             |              1 |        243123 |
+| Corporate Media Men Advertising Ltd          |              1 |        243123 |
+| crossroad                                    |              1 |        243123 |
+| Dental Clinic, Dentist                       |              1 |        243123 |
+| department store                             |              1 |        243123 |
+| Departmental Store                           |              1 |        243123 |
+| Dept                                         |              1 |        243123 |
+| dhobi_ghat                                   |              1 |        243123 |
+| diagnostic_center                            |              1 |        243123 |
+| diagnostic_centre                            |              1 |        243123 |
+| diagnostics                                  |              1 |        243123 |
+| Dispensary                                   |              1 |        243123 |
+| Distance Education                           |              1 |        243123 |
+| disused                                      |              1 |        243123 |
+| dormitory                                    |              1 |        243123 |
+| dress showrrom                               |              1 |        243123 |
+| Drinking Water Facility                      |              1 |        243123 |
+| Edutainment                                  |              1 |        243123 |
+| Election Commission Office                   |              1 |        243123 |
+| electric socket                              |              1 |        243123 |
+| exhibition_centre                            |              1 |        243123 |
+| factory                                      |              1 |        243123 |
+| Family Health Clinic                         |              1 |        243123 |
+| fast_food;bar                                |              1 |        243123 |
+| fast_food;place_of_worship                   |              1 |        243123 |
+| finance                                      |              1 |        243123 |
+| financial                                    |              1 |        243123 |
+| financial_advice                             |              1 |        243123 |
+| flower_shop                                  |              1 |        243123 |
+| Food quality check                           |              1 |        243123 |
+| Forex                                        |              1 |        243123 |
+| fuel;charging_station                        |              1 |        243123 |
+| fuel;post_office                             |              1 |        243123 |
+| function_hall                                |              1 |        243123 |
+| gallery                                      |              1 |        243123 |
+| gambling                                     |              1 |        243123 |
+| Garbage Collection Units                     |              1 |        243123 |
+| Garden                                       |              1 |        243123 |
+| gas cylinder BP                              |              1 |        243123 |
+| geology Dept                                 |              1 |        243123 |
+| government                                   |              1 |        243123 |
+| govt office                                  |              1 |        243123 |
+| Gurudwara                                    |              1 |        243123 |
+| Health centre                                |              1 |        243123 |
+| healthpost                                   |              1 |        243123 |
+| hospital;bank                                |              1 |        243123 |
+| J.P.Nagar branch                             |              1 |        243123 |
+| Juice_center                                 |              1 |        243123 |
+| K.G_school                                   |              1 |        243123 |
+| Karumariamman Temple                         |              1 |        243123 |
+| kennels                                      |              1 |        243123 |
+| kids_area                                    |              1 |        243123 |
+| Kirloskar Institite Of Advanced Mgmt Studies |              1 |        243123 |
+| Ladies Hostel                                |              1 |        243123 |
+| lavoir                                       |              1 |        243123 |
+| lecture_hall                                 |              1 |        243123 |
+| logistics                                    |              1 |        243123 |
+| LORD GANESHA TEMPLE                          |              1 |        243123 |
+| love_hotel                                   |              1 |        243123 |
+| machineshop                                  |              1 |        243123 |
+| madrasa                                      |              1 |        243123 |
+| mall                                         |              1 |        243123 |
+| marketplace;taxi                             |              1 |        243123 |
+| martial_arts                                 |              1 |        243123 |
+| meesava                                      |              1 |        243123 |
+| memorial                                     |              1 |        243123 |
+| Metro                                        |              1 |        243123 |
+| milk_collection                              |              1 |        243123 |
+| mobile shop                                  |              1 |        243123 |
+| Mokhada                                      |              1 |        243123 |
+| money-transfer                               |              1 |        243123 |
+| motorcycle                                   |              1 |        243123 |
+| Muthoot Finance                              |              1 |        243123 |
+| narath                                       |              1 |        243123 |
+| Neelankavil                                  |              1 |        243123 |
+| Netcom Solution, Sector 22-C                 |              1 |        243123 |
+| Nisargopchar Ashram                          |              1 |        243123 |
+| Office Space                                 |              1 |        243123 |
+| Open Auditorium                              |              1 |        243123 |
+| orphanage                                    |              1 |        243123 |
+| party location                               |              1 |        243123 |
+| Petrol Bunk                                  |              1 |        243123 |
+| phone service provider                       |              1 |        243123 |
+| picnic spot                                  |              1 |        243123 |
+| place_of_worship;parking                     |              1 |        243123 |
+| Playground                                   |              1 |        243123 |
+| police station                               |              1 |        243123 |
+| polling_booth                                |              1 |        243123 |
+| polyclinic                                   |              1 |        243123 |
+| power_office                                 |              1 |        243123 |
+| Prayer Space                                 |              1 |        243123 |
+| preschool                                    |              1 |        243123 |
+| printers                                     |              1 |        243123 |
+| public_hall                                  |              1 |        243123 |
+| public_transport                             |              1 |        243123 |
+| Raichur Medical College                      |              1 |        243123 |
+| railway booking office                       |              1 |        243123 |
+| Reasearch Center                             |              1 |        243123 |
+| refugee_site                                 |              1 |        243123 |
+| rental                                       |              1 |        243123 |
+| RESIDENTIAL                                  |              1 |        243123 |
+| rest_house                                   |              1 |        243123 |
+| restaurant & bar                             |              1 |        243123 |
+| restaurant;bank                              |              1 |        243123 |
+| restaurant;cafe                              |              1 |        243123 |
+| road                                         |              1 |        243123 |
+| salon                                        |              1 |        243123 |
+| school;hospital                              |              1 |        243123 |
+| showroom                                     |              1 |        243123 |
+| shrine                                       |              1 |        243123 |
+| social facility                              |              1 |        243123 |
+| social_club                                  |              1 |        243123 |
+| South Rampart Street                         |              1 |        243123 |
+| spa, saloon, cafe                            |              1 |        243123 |
+| Sports Stadium                               |              1 |        243123 |
+| stationery                                   |              1 |        243123 |
+| streetfood                                   |              1 |        243123 |
+| Suvidha Market, Netaji Nagar                 |              1 |        243123 |
+| swimming                                     |              1 |        243123 |
+| Syndicate bank                               |              1 |        243123 |
+| taxi;bank                                    |              1 |        243123 |
+| terminal                                     |              1 |        243123 |
+| tiffincenter                                 |              1 |        243123 |
+| tower_of_silence                             |              1 |        243123 |
+| traffic education                            |              1 |        243123 |
+| traffic signal                               |              1 |        243123 |
+| traffic_signal                               |              1 |        243123 |
+| training_center                              |              1 |        243123 |
+| transport                                    |              1 |        243123 |
+| ultrasound_scanning                          |              1 |        243123 |
+| vendor                                       |              1 |        243123 |
+| village_hall                                 |              1 |        243123 |
+| well                                         |              1 |        243123 |
+| yoga_classes                                 |              1 |        243123 |
++----------------------------------------------+----------------+---------------+
++------------------+-------------+
+| amenity_type     | total_count |
++------------------+-------------+
+| hospital         |       54091 |
+| place_of_worship |       32213 |
+| restaurant       |       27403 |
+| clinic           |       21366 |
+| bank             |       17810 |
+| atm              |       11164 |
+| school           |        9609 |
+| college          |        7233 |
+| fuel             |        6817 |
+| dentist          |        5328 |
+| cafe             |        4497 |
+| fast_food        |        3883 |
+| pharmacy         |        3755 |
+| toilets          |        2754 |
+| doctors          |        2496 |
+| post_office      |        2192 |
+| blood_bank       |        2153 |
+| police           |        2009 |
+| bus_station      |        1819 |
+| bench            |        1790 |
+| parking          |        1536 |
+| waste_basket     |        1375 |
+| bar              |        1154 |
+| library          |        1095 |
+| community_centre |        1026 |
+| drinking_water   |        1017 |
+| marketplace      |         987 |
+| cinema           |         972 |
+| shelter          |         798 |
+| taxi             |         797 |
++------------------+-------------+
++------------+------------+
+| sector     | total_pois |
++------------+------------+
+| Healthcare |      89189 |
+| Other      |      56283 |
+| Food       |      36937 |
+| Finance    |      31166 |
+| Education  |      18579 |
+| Transport  |      10969 |
++------------+------------+
++------------------+-------------+
+| poi_type         | total_count |
++------------------+-------------+
+| hospital         |       54092 |
+| place_of_worship |       32213 |
+| restaurant       |       27403 |
+| clinic           |       21366 |
+| bank             |       17810 |
+| atm              |       11164 |
+| school           |        9615 |
+| college          |        7233 |
+| fuel             |        6817 |
+| dentist          |        5328 |
+| cafe             |        4497 |
+| fast_food        |        3883 |
+| pharmacy         |        3755 |
+| toilets          |        2754 |
+| doctors          |        2496 |
+| post_office      |        2192 |
+| blood_bank       |        2153 |
+| police           |        2009 |
+| bus_station      |        1819 |
+| park             |        1798 |
++------------------+-------------+
+
