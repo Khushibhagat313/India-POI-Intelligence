@@ -85,6 +85,42 @@ Database: `poi_intelligence`
 
 ---
 
+## 📊 Query Results (Sample Data)
+
+*Instead of image screenshots, here are the actual data results from our top queries (full raw output is available in `outputs/query_results.txt`):*
+
+### Q1: Top 10 Amenity Types
+| Amenity Type | Total Count |
+|--------------|-------------|
+| hospital | 54,091 |
+| place_of_worship | 32,213 |
+| restaurant | 27,403 |
+| clinic | 21,366 |
+| bank | 17,810 |
+| atm | 11,164 |
+| school | 9,609 |
+| college | 7,233 |
+| fuel | 6,817 |
+| dentist | 5,328 |
+
+### Q3: Healthcare vs Food Infrastructure
+| Sector | Total POIs |
+|--------|------------|
+| Healthcare | 89,189 |
+| Food | 36,937 |
+
+### Q9: Sector-wise Breakdown
+| Sector | Total POIs |
+|--------|------------|
+| Healthcare | 89,189 |
+| Other | 56,283 |
+| Food | 36,937 |
+| Finance | 31,166 |
+| Education | 18,579 |
+| Transport | 10,969 |
+
+---
+
 ## 📂 Project Structure
 
 ```
